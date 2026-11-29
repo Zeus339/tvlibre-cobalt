@@ -1,7 +1,7 @@
 {
-  "built": "2026-11-27T16:49:19.403Z",
+  "built": "2026-11-29T20:40:50.205Z",
   "ubo": "1.77.4",
-  "rules": 31,
+  "rules": 30,
   "functions": 31,
   "tizentube": "1.15.2",
   "report": [
@@ -16,7 +16,6 @@
     "json-prune-fetch-response.js | filters.min.txt",
     "json-prune.js | filters.min.txt",
     "trusted-replace-node-text.js | quick-fixes.min.txt",
-    "trusted-edit-inbound-object.js | quick-fixes.min.txt",
     "trusted-edit-inbound-object.js | quick-fixes.min.txt",
     "trusted-edit-inbound-object.js | quick-fixes.min.txt",
     "trusted-edit-inbound-object.js | quick-fixes.min.txt",
