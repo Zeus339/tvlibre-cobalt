@@ -1,9 +1,9 @@
 {
-  "built": "2026-12-30T19:43:12.933Z",
+  "built": "2027-01-01T07:13:39.779Z",
   "ubo": "1.78.2",
   "rules": 30,
   "functions": 31,
-  "tizentube": "1.15.2",
+  "tizentube": "1.15.3",
   "report": [
     "trusted-replace-xhr-response.js | filters.min.txt",
     "trusted-replace-xhr-response.js | filters.min.txt",
